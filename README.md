@@ -7,10 +7,9 @@
 
 <samp>
 
-[trustlayer](https://github.com/Maxikozie/good-will-prompting) — tells AI assistants which document to trust<br>
 [safelink-guard](https://github.com/Maxikozie/FMHY-SafeLink-Guard) — flags scam links inline, now part of FMHY<br>
-[shira-ui](https://github.com/Maxikozie/shira-ui) — a desktop app for a CLI music downloader<br>
-[tuckaway](https://github.com/Maxikozie/Tuckaway) — remaps a G502 mouse without G HUB, saved in the mouse itself<br>
+[blokmap-snipe](https://github.com/Maxikozie/blokmap-snipe) — books your study seat the moment booking opens<br>
+[hiring-panel](https://github.com/Maxikozie/hiring-panel) — a Claude Code skill that reviews your resume<br>
 
 </samp>
 
