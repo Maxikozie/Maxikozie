@@ -16,4 +16,4 @@
 
 <br>
 
-<sub><samp>[linkedin](https://www.linkedin.com/in/maximilian-schutte) · [kaggle](https://www.kaggle.com/maximilianschutte)</samp></sub>
+<sub><samp>[maxikozie.cc](https://maxikozie.cc) · [linkedin](https://www.linkedin.com/in/maximilian-schutte) · [kaggle](https://www.kaggle.com/maximilianschutte)</samp></sub>
