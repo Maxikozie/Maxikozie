@@ -9,7 +9,7 @@
 
 [safelink-guard](https://github.com/Maxikozie/FMHY-SafeLink-Guard) — flags scam links inline, now part of FMHY<br>
 [blokmap-snipe](https://github.com/Maxikozie/blokmap-snipe) — books your study seat the moment booking opens<br>
-[hiring-panel](https://github.com/Maxikozie/skills/tree/main/skills/hiring-panel) — a Claude Code skill that reviews your resume<br>
+[tuckaway](https://github.com/Maxikozie/Tuckaway) — sets up a Logitech G502 without G HUB, saved in the mouse itself<br>
 
 </samp>
 
